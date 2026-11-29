@@ -20,12 +20,14 @@ public:
     bool mIsDead; // _8
 };
 
-template<typename T>
+template < typename T >
 class ActorStateBase : public ActorStateBaseInterface {
 public:
-    inline ActorStateBase(const char* pName) : ActorStateBaseInterface(pName) {
+    ActorStateBase(const char* pName, T* pHost) : ActorStateBaseInterface(pName), mHost(pHost) {}
 
+    T* getHost() const {
+        return mHost;
     }
 
-    virtual ~ActorStateBase();
+    /* 0xC */ T* mHost;
 };
