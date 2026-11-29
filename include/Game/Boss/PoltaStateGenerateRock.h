@@ -15,7 +15,6 @@ public:
 	void exeGenerate();
 	void exeEnd();
 
-	Polta* mOwner;				// 0x0C
 	s32 mPatternIndex;			// 0x10
 	s32 mIndexIntoPattern;		// 0x14
 	s32 mMaxIndexIntoPattern;	// 0x18

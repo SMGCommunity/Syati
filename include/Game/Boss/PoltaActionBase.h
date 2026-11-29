@@ -5,7 +5,7 @@
 class Polta;
 class HitSensor;
 
-class PoltaActionBase : public ActorStateBaseInterface {
+class PoltaActionBase : public ActorStateBase< Polta > {
 public:
 	PoltaActionBase(const char*, Polta*);
 
@@ -21,6 +21,5 @@ public:
     bool updateBreakBody();
     bool updateDamageCore();
 
-    Polta* mPoltaPtr;
     s32 _10; // Unknown
 };
