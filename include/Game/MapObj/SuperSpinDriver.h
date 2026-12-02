@@ -15,6 +15,10 @@ public:
 
 	void initColor();
 	void onUse();
+	
+	void requestEmptyAppear();
+	void requestAppear();
+
 
 	s32 _90;
 	SpinDriverShootPath *mShootPath;			// _94

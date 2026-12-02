@@ -4,7 +4,10 @@
 
 class StarPointerController;
 class StarPointerLayout;
-class StarPointerGuidance;
+class StarPointerGuidance{
+public:
+    bool request1PGuidance(const char*, bool);
+};
 
 class StarPointerPeekZ {
 public:
