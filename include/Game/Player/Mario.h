@@ -380,7 +380,7 @@ public:
     TVec3f _67C;
     TVec3f _688;
     TVec3f _694;
-    u32 _6A0;
+    AreaObj* _6A0;
     u8 _6A4;
     u8 _6A5;
     u8 _6A6;
