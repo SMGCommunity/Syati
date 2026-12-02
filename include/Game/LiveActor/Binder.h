@@ -33,8 +33,8 @@ public:
     f32 _1C;
     s32 _20;
     u32 _24;
-    s32 _28;
-    u32* _2C;
+    s32 mPlaneNum;
+    HitInfo* mPlane;
     TVec3f _30;
     HitInfo _3C;
     f32 _C8;

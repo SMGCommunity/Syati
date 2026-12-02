@@ -248,7 +248,10 @@ namespace JGeometry {
         void makeRotate(const TVec3f &, f32);
         void makeQuat(const TQuat4f &rSrc);
         void setPositionFromLookAt(const TPosition3<T> &rLookAt);
-        void setQT(const TQuat4f &rSrcQuat, const TVec3f &rSrcTrans);
+        void setQT(const TQuat4f &rSrcQuat, const TVec3f &rSrcTrans) {
+            TRotation3< T >::setQuat(rSrcQuat);
+            setTrans(rSrcTrans);
+        }
 
         inline void getTransInline(TVec3f &rDest) const {
             f32 z = mMtx[2][3];
