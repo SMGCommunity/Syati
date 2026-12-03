@@ -134,6 +134,8 @@ namespace JGeometry {
 
         void mul(const TVec3<T> &, const TVec3<T> &);
 
+
+
         void div(const TVec3<T> &rOther) {
             this->x /= rOther.x;
             this->y /= rOther.y;

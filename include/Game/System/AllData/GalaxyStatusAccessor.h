@@ -38,7 +38,7 @@ public:
 	s32 getPowerStarNumOwned() const;
 	s32 getGreenStarNumOwned() const;
 	bool hasCometScenario() const;
-
+	s32 getNormalPowerStarNumWithoutComet() const;
 	ScenarioData* mScenarioData; // _0
 };
 
