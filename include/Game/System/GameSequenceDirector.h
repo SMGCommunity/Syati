@@ -1,8 +1,8 @@
 #pragma once
 
 #include "revolution/types.h"
+#include "Game/System/GameSystemDataHolder.h"
 
-class SystemDataTableHolder;
 class GameSequenceProgress;
 class SaveDataHandleSequence;
 class StarPointerOnOffController;
@@ -10,7 +10,7 @@ class NWC24Messenger;
 
 class GameSequenceDirector {
 public:
-	GameSequenceDirector(SystemDataTableHolder* pSystemDataTable);
+	GameSequenceDirector(GameSystemDataHolder* pSystemDataTable);
 
 	void initAfterResourceLoaded();
 	void update();
