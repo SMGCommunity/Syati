@@ -36,14 +36,12 @@ public:
     const bool getValue(int index, const char *pField, T *pDest) const;
 
     template<typename T>
-    JMapInfoIter findElement(const char *, const char *, int) const;
+    JMapInfoIter findElement(const char *, T, int) const;
 
     s32 getValueFast(int, int, const char **pDest) const;
     s32 getValueFast(int, int, u32 *pDest) const;
     s32 getValueFast(int, int, s32 *pDest) const;
 
-    template<typename T>
-    JMapInfoIter findElement(const char *, s32, int) const;
     JMapInfoIter end() const;
 
     const JMapData* mData; // _0
