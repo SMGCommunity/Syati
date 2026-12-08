@@ -6,6 +6,7 @@
 #include "Game/System/FileLoader.h"
 #include "Game/System/FileLoaderThread.h"
 #include "Game/System/FileRipper.h"
+#include "Game/System/GameDataConst.h"
 #include "Game/System/GameEventFlagTable.h"
 #include "Game/System/GameSystem.h"
 #include "Game/System/GameSystemDataHolder.h"
@@ -25,6 +26,7 @@
 #include "Game/System/ResourceInfo.h"
 #include "Game/System/ScenarioDataParser.h"
 #include "Game/System/StarPointerOnOffController.h"
+#include "Game/System/StationedFileInfo.h"
 #include "Game/System/WPadHolder.h"
 
 #include "Game/System/AllData/GalaxyStatusAccessor.h"
