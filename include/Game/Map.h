@@ -29,6 +29,7 @@
 // LightFunction
 // LightPointCtrl
 #include "Game/Map/LightZoneDataHolder.h"        // unfinished
+#include "Game/Map/MiniStarCheckPoint.h"
 // "unknown group of functions"
 // NamePosHolder
 // OceanSphere

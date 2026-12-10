@@ -9,13 +9,13 @@ class PointPartInfo {
 public:
     PointPartInfo();
 
-    const char* mPartsTypeName;
-    s32 mPointIndex;
-    s32 mPartsIndex;
-    s32 mParam00;
-    s32 mParam01;
-    s32 mParam02;
-    LiveActor* mModel;
+    const char* mPartsTypeName; // _0
+    s32 mPointIndex;            // _4
+    s32 mPartsIndex;            // _8
+    s32 mParam00;               // _C
+    s32 mParam01;               // _10
+    s32 mParam02;               // _14
+    LiveActor* mModel;          // _18
 };
 
 class PointPartsHolder {
