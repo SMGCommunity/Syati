@@ -27,6 +27,7 @@
 #include "Game/System/ScenarioDataParser.h"
 #include "Game/System/StarPointerOnOffController.h"
 #include "Game/System/StationedFileInfo.h"
+#include "Game/System/TitleSequenceProduct.h"
 #include "Game/System/WPadHolder.h"
 
 #include "Game/System/AllData/GalaxyStatusAccessor.h"
