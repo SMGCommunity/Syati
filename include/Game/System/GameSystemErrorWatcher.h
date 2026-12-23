@@ -4,8 +4,7 @@
 #include "Game/System/NerveExecutor.h"
 #include "Game/Util/TriggerChecker.h"
 #include "Game/Screen/BatteryInfo.h"
-
-class ErrorMessageWindow;
+#include "Game/Screen/ErrorMessageWindow.h"
 
 namespace nw4r {
     namespace lyt {
@@ -15,6 +14,11 @@ namespace nw4r {
 
 class GameSystemErrorWatcher : public NerveExecutor {
 public:
+    struct Message {
+        /* 0x00 */ const char* mId;
+        /* 0x04 */ ErrorMessageWindow::MessageType mType;
+    };
+
     GameSystemErrorWatcher(const char *pName);
     ~GameSystemErrorWatcher();
     void initAfterResourceLoaded();

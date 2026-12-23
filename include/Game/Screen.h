@@ -9,6 +9,7 @@
 #include "Game/Screen/CounterLayoutAppearer.h"
 #include "Game/Screen/CounterLayoutController.h"
 #include "Game/Screen/CountUpPaneRumbler.h"
+#include "Game/Screen/ErrorMessageWindow.h"
 #include "Game/Screen/FileSelectButton.h"
 #include "Game/Screen/FileSelectInfo.h"
 #include "Game/Screen/GameSceneLayoutHolder.h"
