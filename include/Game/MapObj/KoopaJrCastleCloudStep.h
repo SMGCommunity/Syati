@@ -28,8 +28,8 @@ class KoopaJrCastleCloudStep : public LiveActor {
   DemoObj *mAlphaModel;      // _90
   SpringValue *mSpringValue; // _94
   TVec3f mInitPosition;      // _98
-  u32 _A4;
-  u32 _A8;
+  s32 _A4;
+  s32 _A8;
   f32 mAlphaBrkFrame;   // _AC
   bool mValidateShadow; // _B0
 };
