@@ -12,12 +12,9 @@ class KoopaJrCastleCloudStep : public LiveActor {
   virtual void makeActorAppeared();
   virtual void makeActorDead();
   virtual void calcAndSetBaseMtx();
-  virtual bool receiveMsgPlayerAttack(u32 msg, HitSensor *pSender,
-                                      HitSensor *pReceiver);
-  virtual bool receiveMsgEnemyAttack(u32 msg, HitSensor *pSender,
-                                     HitSensor *pReceiver);
-  virtual bool receiveOtherMsg(u32 msg, HitSensor *pSender,
-                               HitSensor *pReceiver);
+  virtual bool receiveMsgPlayerAttack(u32 msg, HitSensor *pSender, HitSensor *pReceiver);
+  virtual bool receiveMsgEnemyAttack(u32 msg, HitSensor *pSender, HitSensor *pReceiver);
+  virtual bool receiveOtherMsg(u32 msg, HitSensor *pSender, HitSensor *pReceiver);
 
   void requestDie();
   // void fn_802BEE50(); // related to KoopaJrCastleWindHolder
