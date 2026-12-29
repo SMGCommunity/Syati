@@ -1,5 +1,6 @@
 #pragma once
 
+#include "Game/Demo.h"
 #include "JSystem/JGeometry.h"
 
 class LayoutActor;
@@ -88,29 +89,6 @@ namespace MR {
     bool isNormalTalking();
     LiveActor* getTalkingActor();
 };
-
-namespace DemoStartInfo {
-    enum DemoType {
-        DEMOTYPE_0,
-        DEMOTYPE_1,
-    };
-
-    enum CinemaFrameType {
-        CINEMAFRAMETYPE_0,
-        CINEMAFRAMETYPE_1,
-    };
-
-    enum StarPointerType {
-        STARPOINTERTYPE_0,
-        STARPOINTERTYPE_1,
-        STARPOINTERTYPE_2,
-    };
-
-    enum DeleteEffectType {
-        DELETEEFFECTYPE_0,
-        DELETEEFFECTYPE_1,
-    };
-}
 
 namespace DemoStartRequestUtil {
     void startDemoSystem(LiveActor* pOwner, const char* demoName, s32 marioMode, DemoStartInfo::DemoType, DemoStartInfo::CinemaFrameType, DemoStartInfo::StarPointerType, DemoStartInfo::DeleteEffectType, const char*);
