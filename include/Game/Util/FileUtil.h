@@ -12,7 +12,7 @@ namespace MR {
     bool makeObjectArchiveFileName(char* outFullPathBuffer, u32 bufferLength, const char* objectName); // returns true/false based on if the object archive exists or not
 
     // int should be JKRDvdRipper::EAllocDirection but whatever
-    JKRArchive* loadToMainRAM(const char *, u8 *, JKRHeap *, int);
+    void* loadToMainRAM(const char *, u8 *, JKRHeap *, int);
     JKRArchive* mountArchive(const char *, JKRHeap *, bool);
 
     void* receiveFile(const char *);
