@@ -7,6 +7,8 @@ class MarioActor;
 class Mario;
 class MarioState;
 class MarioAnimator;
+class Triangle;
+class HitSensor;
 
 class MarioModule {
 public:
@@ -27,6 +29,7 @@ public:
     void changeAnimation(const char *, u32);
     void changeAnimationUpper(const char *, const char *);
     void changeAnimationNonStop(const char *);
+    void stopAnimation(const char *, const char *);
     void stopAnimationUpper(const char *, const char *);
     void playSound(const char *, s32);
     void stopSound(const char *, u32);

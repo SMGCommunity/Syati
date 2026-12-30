@@ -145,6 +145,7 @@ public:
 	
 	void beginRush(HitSensor *);
 	bool tryStandardRush();
+	bool sendMsgUpperPunch(HitSensor*);
 
 	u8 _90;
 	s32 _94;

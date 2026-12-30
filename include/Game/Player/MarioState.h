@@ -1,8 +1,6 @@
 #pragma once
 
 #include "revolution.h"
-#include "Game/NameObj/NameObj.h"
-#include "Game/LiveActor/HitSensor.h"
 #include "Game/Player/MarioModule.h"
 
 #define MARIO_DEFAULT 0x00
@@ -46,6 +44,8 @@
 #define MARIO_YOSHI_BALLOON 0x27
 #define MARIO_YOSHI_SHOT 0x28
 #define MARIO_YOSHI_DASH 0x29
+
+class HitSensor;
 
 class MarioState : public MarioModule
 {

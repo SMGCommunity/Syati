@@ -2,10 +2,6 @@
 
 #include "revolution.h"
 #include "Game/Player/MarioModule.h"
-#include "Game/Player/MarioSwim.h"
-#include "Game/Player/MarioHang.h"
-#include "Game/Player/MarioWall.h"
-#include "Game/Player/MarioWait.h"
 
 class MarioActor;
 class MarioState;
@@ -22,6 +18,10 @@ class MarioFireDance;
 class MarioAbyssDamage;
 class MarioDarkDamage;
 class MarioStep;
+class MarioSwim;
+class MarioHang;
+class MarioWall;
+class MarioWait;
 class MarioBump;
 class MarioParalyze;
 class MarioStun;
@@ -65,6 +65,7 @@ public:
     void tryJump();
     void trySquatJump();
     void trySpinJump(u8);
+    void tryForcePowerJump(const TVec3f&, bool);
     void resetSleepTimer();
 
     void updateCubeCode();
@@ -92,6 +93,11 @@ public:
     bool isDamaging() const;
     bool doRecovery();
     bool checkStartSwim();
+
+    void fixSideVecFromFrontUp();
+    void setSideVec(const TVec3f&);
+    void setHeadVec(const TVec3f&);
+    void setFrontVec(const TVec3f&);
 
     u8 _8;
     u8 _9;
