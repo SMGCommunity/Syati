@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 
 #include "revolution.h"
 
@@ -174,4 +174,6 @@ namespace MR {
 	NameObj* createSceneObj(int sceneObjId);
 	SceneObjHolder* getSceneObjHolder();
 	bool isExistSceneObj(int sceneObjId);
+
+	NameObj *createSpinCloudBlockGroup();
 };
