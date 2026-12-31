@@ -49,6 +49,7 @@ class MarioYoshiShot;
 class MarioYoshiDash;
 class MarioMove;
 struct SoundList;
+class AreaObj;
 
 class Mario : public MarioModule {
 public:
