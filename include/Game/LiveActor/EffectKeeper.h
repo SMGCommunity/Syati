@@ -12,7 +12,7 @@ public:
 
     void init(LiveActor *);
     void initAfterPlacementForAttributeEffect(Mtx *);
-    void setBinder(Binder *);
+    void setBinder(const Binder *);
     void addEffect(const char *, LiveActor *);
     void registerEffect(const char *, Mtx *, const char *, const char *);
     void registerSyncBckEffect(XanimePlayer*, const char*, const char*, s32, f32, f32, bool);
